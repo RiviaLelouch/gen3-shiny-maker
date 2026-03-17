@@ -1,0 +1,14 @@
+{
+    "folders": [
+        {
+            "name": "Root",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "editor.tabSize": 2,
+        "editor.formatOnSave": true,
+        "cSpell.words": [
+        ]
+      }
+}
